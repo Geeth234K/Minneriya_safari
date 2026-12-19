@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 
+
 const quickLinks = [
   { href: "/about", label: "About Us" },
   { href: "/activities", label: "Activities" },
